@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SunnyStay Hotel - Rooms</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container">
+      <h1 class="logo">SunnyStay</h1>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="rooms.html">Rooms</a>
+        <a href="admin.html">Admin</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2>Available Rooms</h2>
+    <div id="rooms-grid" class="rooms-grid"></div>
+  </main>
+
+  <!-- Booking Modal -->
+  <div id="booking-modal" class="modal hidden">
+    <div class="modal-card">
+      <button id="close-modal" class="close-btn">&times;</button>
+      <h3>Book Room</h3>
+      <form id="booking-form">
+        <label>Room:</label>
+        <input id="room-name" name="room" readonly />
+        <label>Name:</label>
+        <input id="guest-name" name="name" required />
+        <label>Check-in:</label>
+        <input id="checkin" type="date" name="checkin" required />
+        <label>Check-out:</label>
+        <input id="checkout" type="date" name="checkout" required />
+        <button type="submit" class="btn">Confirm Booking</button>
+      </form>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© SunnyStay Hotel</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

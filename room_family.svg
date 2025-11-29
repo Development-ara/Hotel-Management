@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500">
+  <defs><linearGradient id="d" x1="0" x2="1"><stop offset="0" stop-color="#10b981"/><stop offset="1" stop-color="#84cc16"/></linearGradient></defs>
+  <rect width="100%" height="100%" fill="#f0fdf4"/>
+  <rect x="30" y="30" width="740" height="440" rx="16" fill="url(#d)"/>
+  <text x="60" y="120" font-size="46" font-weight="700" fill="#fff" font-family="Arial">Family Room</text>
+  <text x="60" y="170" font-size="18" fill="#fff" font-family="Arial">Perfect for families • 4 guests</text>
+</svg>
